@@ -1,0 +1,10 @@
+{
+  "id": "supermaven",
+  "name": "Supermaven",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Native Supermaven AI code/text completion inside Obsidian.",
+  "author": "Suryansh Thakur",
+  "authorUrl": "https://github.com/Suryansh06T",
+  "isDesktopOnly": true
+}

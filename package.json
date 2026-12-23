@@ -1,0 +1,25 @@
+{
+  "name": "obsidian-supermaven",
+  "version": "0.1.0",
+  "description": "Supermaven AI completion for Obsidian",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "node esbuild.config.mjs production",
+    "lint": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@codemirror/language": "^6.0.0",
+    "@codemirror/state": "6.5.0",
+    "@codemirror/view": "6.38.6",
+    "@lezer/highlight": "^1.2.0",
+    "@types/node": "^26.1.1",
+    "esbuild": "^0.21.0",
+    "obsidian": "1.13.1",
+    "typescript": "^5.4.0"
+  },
+  "overrides": {
+    "@codemirror/state": "6.5.0",
+    "@codemirror/view": "6.38.6"
+  }
+}
